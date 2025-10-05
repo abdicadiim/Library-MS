@@ -38,14 +38,14 @@ USE library_management;
 4. Environment Configuration
 Create a .env file in the root directory with the following content:
 
-# Database Configuration
+#Database Configuration
 DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=your_mysql_password
 DB_NAME=library_management
 DB_PORT=3306
 
-# Server Configuration
+#Server Configuration
 PORT=3000
 NODE_ENV=development
 5. Run the Application
@@ -70,7 +70,7 @@ library-management-system/
 │   │   └── contact.js     # Contact form
 │   ├── index.html         # Home page
 │   ├── books.html         # Books management page
-│   ├── students.html      # Students management page
+│   ├── students.html      #Students management page
 │   ├── issue-book.html    # Issue book page
 │   ├── return-book.html   # Return book page
 │   └── contact.html       # Contact page
@@ -211,3 +211,4 @@ Create a Pull Request
 For support and questions, please use the contact form in the application or create an issue in the repository.
 
 Happy Library Managing! 📚 # Library-MS # LibraryMS # Library-MS
+
