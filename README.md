@@ -272,7 +272,10 @@ For support and questions, please use the contact form in the application or cre
 ---
 
 **Happy Library Managing! 📚**
-#   L i b r a r y - M S  
- #   L i b r a r y M S  
- #   L i b r a r y - M S  
+#   L i b r a r y - M S 
+ 
+ #   L i b r a r y M S 
+ 
+ #   L i b r a r y - M S 
+ 
  
